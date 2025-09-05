@@ -4,7 +4,5 @@ document.addEventListener('DOMContentLoaded', () => {
       if(entry.isIntersecting) entry.target.classList.add('visible');
     });
   }, {threshold:0.15});
-
-  document.querySelectorAll('.card, .testimonial, .hero-content')
-    .forEach(el => observer.observe(el));
+  document.querySelectorAll('.card, .testimonial, .hero-content').forEach(el => observer.observe(el));
 });
